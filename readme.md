@@ -1,0 +1,1 @@
+He abierto la carpeta en la terminal y he puesto git init
